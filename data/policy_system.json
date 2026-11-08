@@ -1,0 +1,243 @@
+{
+ "types": [
+  {
+   "type": 0,
+   "rule": "comm",
+   "children": [
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "type": 1,
+   "rule": "comm",
+   "children": [
+    [
+     5,
+     2
+    ],
+    [
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "type": 2,
+   "rule": "conj",
+   "children": [
+    [
+     6,
+     2
+    ],
+    [
+     3,
+     1
+    ]
+   ]
+  },
+  {
+   "type": 3,
+   "rule": "comm",
+   "children": [
+    [
+     7,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ]
+  },
+  {
+   "type": 4,
+   "rule": "comm",
+   "children": [
+    [
+     5,
+     2
+    ],
+    [
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "type": 5,
+   "rule": "conj",
+   "children": [
+    [
+     8,
+     2
+    ],
+    [
+     3,
+     1
+    ]
+   ]
+  },
+  {
+   "type": 6,
+   "rule": "conj",
+   "children": [
+    [
+     9,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "type": 7,
+   "rule": "conj",
+   "children": [
+    [
+     10,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "type": 8,
+   "rule": "conj",
+   "children": [
+    [
+     11,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "type": 9,
+   "rule": "rprod",
+   "children": [
+    [
+     12,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "type": 10,
+   "rule": "conj",
+   "children": [
+    [
+     13,
+     2
+    ],
+    [
+     3,
+     1
+    ]
+   ]
+  },
+  {
+   "type": 11,
+   "rule": "rprod",
+   "children": [
+    [
+     15,
+     1
+    ],
+    [
+     4,
+     1
+    ]
+   ]
+  },
+  {
+   "type": 12,
+   "rule": "conj",
+   "children": [
+    [
+     16,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "type": 13,
+   "rule": "lprod",
+   "children": [
+    [
+     5,
+     1
+    ],
+    [
+     4,
+     1
+    ]
+   ]
+  },
+  {
+   "type": 14,
+   "rule": "conj",
+   "children": [
+    [
+     13,
+     2
+    ],
+    [
+     3,
+     1
+    ]
+   ]
+  },
+  {
+   "type": 15,
+   "rule": "conj",
+   "children": [
+    [
+     11,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "type": 16,
+   "rule": "lprod",
+   "children": [
+    [
+     14,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  }
+ ],
+ "u_certificate": "18153/50000"
+}

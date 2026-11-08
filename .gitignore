@@ -1,0 +1,12 @@
+__pycache__/
+*.pkl
+code/solver
+code/solver_rel
+paper/*.aux
+paper/*.log
+paper/*.fls
+paper/*.fdb_latexmk
+*.exe
+work/*.pkl
+.venv/
+paper/*.out
