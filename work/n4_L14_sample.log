@@ -1,0 +1,2 @@
+L=14: 6327 classes; kept 817 {(3, 3, 4, 4): 430, (2, 3, 4, 5): 170, (3, 3, 3, 5): 114, (2, 4, 4, 4): 76, (2, 2, 5, 5): 12, (2, 2, 4, 6): 5, (2, 3, 3, 6): 10}; pruned 5510
+results (kind, realizable; None = time limit): count -> {('pruned', False): 16, ('pruned', None): 24, ('kept', False): 52, ('kept', True): 8}

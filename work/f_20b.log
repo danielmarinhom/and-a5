@@ -1,0 +1,12 @@
+[     0s] round 0: types 11 done 3 | optimistic(f=2.0) lambda=3.00000 frontier 2 | REAL lambda=4.000000 exponent 2.00000 policy types 2
+[     7s] round 20: types 3301 done 92 | optimistic(f=2.0) lambda=3.23607 frontier 2 | REAL lambda=3.499991 exponent 1.80735 policy types 16
+[    16s] round 40: types 9193 done 154 | optimistic(f=2.0) lambda=3.23607 frontier 3 | REAL lambda=3.414214 exponent 1.77155 policy types 5
+[   164s] round 60: types 94468 done 648 | optimistic(f=2.0) lambda=3.30625 frontier 74 | REAL lambda=3.332010 exponent 1.73639 policy types 91
+[   437s] round 80: types 192327 done 1757 | optimistic(f=2.0) lambda=3.32168 frontier 62 | REAL lambda=3.323221 exponent 1.73258 policy types 147
+[   648s] round 100: types 233815 done 2869 | optimistic(f=2.0) lambda=3.32208 frontier 38 | REAL lambda=3.322714 exponent 1.73236 policy types 167
+[   789s] round 120: types 272311 done 3459 | optimistic(f=2.0) lambda=3.32262 frontier 32 | REAL lambda=3.322714 exponent 1.73236 policy types 173
+[   940s] round 140: types 332252 done 3973 | optimistic(f=2.0) lambda=3.32262 frontier 24 | REAL lambda=3.322714 exponent 1.73236 policy types 175
+[  1016s] round 160: types 343658 done 4401 | optimistic(f=2.0) lambda=3.32262 frontier 19 | REAL lambda=3.322714 exponent 1.73236 policy types 175
+[  1104s] round 180: types 359207 done 4842 | optimistic(f=2.0) lambda=3.32262 frontier 26 | REAL lambda=3.322714 exponent 1.73236 policy types 183
+[  1187s] round 200: types 376545 done 5243 | optimistic(f=2.0) lambda=3.32266 frontier 18 | REAL lambda=3.322714 exponent 1.73236 policy types 185
+FINAL lambda=3.3227144 exponent log2(lambda)=1.732362  types 395444 done 5419
