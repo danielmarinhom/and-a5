@@ -1,0 +1,8 @@
+{"seq": "0101010102323", "group": "A5", "realizable": 0, "order": "2310", "states": [3, 8, 304878, 0], "time": 38.480}
+{"seq": "0101010123032", "group": "A5", "realizable": 0, "order": "2310", "states": [3, 37, 5858853, 0], "time": 189.598}
+{"seq": "0101010202313", "group": "A5", "realizable": 0, "order": "2310", "states": [3, 37, 304878, 0], "time": 24.585}
+{"seq": "0101010203123", "group": "A5", "realizable": 0, "order": "2310", "states": [3, 8, 17304, 0], "time": 1.955}
+{"seq": "0101010203232", "group": "A5", "realizable": 0, "order": "3210", "states": [3, 103, 299546, 0], "time": 24.297}
+{"seq": "0101010213023", "group": "A5", "realizable": 0, "order": "2310", "states": [3, 8, 17304, 0], "time": 1.445}
+{"seq": "0101010213213", "group": "A5", "realizable": 0, "order": "2301", "states": [3, 8, 304878, 0], "time": 21.429}
+{"seq": "0101010230232", "group": "A5", "realizable": 0, "order": "3210", "states": [3, 103, 299546, 0], "time": 9.885}

@@ -1,0 +1,11 @@
+6 classes 2 realizable 0 [] time 0.0s
+7 classes 2 realizable 0 [] time 0.0s
+8 classes 6 realizable 2 ['01020102', '01021012'] time 0.0s
+9 classes 7 realizable 3 ['010120102', '010210212', '012012012'] time 0.0s
+10 classes 16 realizable 9 ['0101020102', '0101021012', '0101201012', '0101201202', '0101202102', '0101210102', '0102010212', '0102012012', '0102102012'] time 1.4s
+L=6: agrees with work/and3_patterns.json: True
+L=7: agrees with work/and3_patterns.json: True
+L=8: agrees with work/and3_patterns.json: True
+L=9: agrees with work/and3_patterns.json: True
+L=10: agrees with work/and3_patterns.json: True
+AND3 TABLES AGREE

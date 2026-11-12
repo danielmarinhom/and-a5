@@ -1,0 +1,14 @@
+L=13: rows 2061, cover my 2061 patterns: True, realizable: 0, cpu 18043 s, max 904 s
+L=8: 7 patterns, decided 7, realizable 0, cpu 0 s
+L=9: 17 patterns, decided 17, realizable 0, cpu 0 s
+L=10: 80 patterns, decided 80, realizable 0, cpu 1 s
+L=11: 214 patterns, decided 214, realizable 0, cpu 25 s
+L=12: 743 patterns, decided 743, realizable 0, cpu 760 s
+L=13 read profiles: {(2, 3, 3, 5): 425, (3, 3, 3, 4): 489, (2, 3, 4, 4): 842, (2, 2, 4, 5): 263, (2, 2, 3, 6): 42}
+L=12 read profiles: {(2, 2, 3, 5): 102, (2, 3, 3, 4): 408, (2, 2, 4, 4): 145, (3, 3, 3, 3): 83, (2, 2, 2, 6): 5}
+92 survivors (solver v1): rows 92 realizable 0 cpu 593 s; same verdict in final-solver run: True
+18 survivors L=12 (solver v1): rows 18 realizable 0
+../work/n4_L13.jsonl: 230 rows, 0 with count>0; in my runs 230; verdicts agree 230
+../work/n4_L12.jsonl: 743 rows, 0 with count>0; in my runs 743; verdicts agree 743
+filter_counts.json: {'8': {'patterns': 7, 'fine': 0, 'coarse': 0}, '9': {'patterns': 17, 'fine': 0, 'coarse': 0}, '10': {'patterns': 80, 'fine': 0, 'coarse': 0}, '11': {'patterns': 214, 'fine': 0, 'coarse': 0}, '12': {'patterns': 743, 'fine': 18, 'coarse': 18}, '13': {'patterns': 2061, 'fine': 92, 'coarse': 92}, '14': {'patterns': 6327, 'fine': 817, 'coarse': 817}}
+and3_ref.json: {'6': (2, []), '7': (2, []), '8': (6, ['01020102', '01021012']), '9': (7, ['010120102', '010210212', '012012012']), '10': (16, ['0101020102', '0101021012', '0101201012', '0101201202', '0101202102', '0101210102', '0102010212', '0102012012', '0102102012'])}

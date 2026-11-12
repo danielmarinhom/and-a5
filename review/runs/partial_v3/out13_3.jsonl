@@ -1,0 +1,4 @@
+{"seq": "0101010123023", "group": "A5", "realizable": 0, "order": "2310", "states": [3, 8, 304878, 0], "time": 24.728}
+{"seq": "0101010202303", "group": "A5", "realizable": 0, "order": "2310", "states": [3, 37, 99356, 0], "time": 11.399}
+{"seq": "0101010203032", "group": "A5", "realizable": 0, "order": "2310", "states": [3, 37, 99356, 0], "time": 26.015}
+{"seq": "0101010203213", "group": "A5", "realizable": 0, "order": "2310", "states": [3, 8, 17304, 0], "time": 1.937}

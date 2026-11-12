@@ -1,0 +1,113 @@
+====================================================================================================
+FILE ../data/types_formula.json
+  ok   137 types, each a pair of disjoint non-empty subsets of A5
+  ok   root type 0 = ({1},{a 5-cycle})
+  ok   all 137 AND-rules and 137 OR-rules valid by enumeration of all child values
+   multiplicity patterns: {(2, 2): 50, (2, 1): 146, (1, 1): 78}
+   word shapes (x' = inverted occurrence): {"xyx'y'": 50, "x'yx": 15, "xyx'": 81, 'xyx': 32, "xy'x'": 8, "xy'x": 2, "y'x'": 10, 'xy': 56, "x'y": 10, "x'yx'": 5, "y'x": 2, "x'y'x'": 3}
+  ok   v has 137 rational entries, all >= 1
+  ok   sum_j mult_j v[child_j] <= lambda v[type] for all types and both gates (exact rationals); min relative slack 5.687e-07
+   lambda = 1662771/500000 = 3.325542000, log2(lambda) = 1.733589492, v_root = 2.0479792377, max v = 2.100236
+   worst-case root lengths d=1..12: [4, 14, 48, 156, 512, 1704, 5696, 18928, 63040, 209568, 696832, 2316480]
+   growth ratio W(40)/W(39) = 3.325540 (log2 = 1.733589)
+  ok   worst-case root length <= v_root * lambda^d for d <= 40 (consistency with the certificate)
+  ok   every type: all depth-1 formulas (both gates, all signs; distinct variables and one shared variable): 2192 formulas, all inputs
+  ok   every type: all 8 gate patterns of depth 2 (positive literals and random signs): 2192 formulas, all inputs
+  ok   root: all 128 gate patterns of depth 3 on 8 variables (positive and random signs): 256 formulas, all 256 inputs; max length 48
+  ok   root: depth 4 on 16 variables: all-AND, all-OR, both alternating, 40 random formulas with random signs; all 65536 inputs; max length 156 (worst-case bound 156)
+  ok   root: 6 random formulas of depth 5 with repeated variables (32 leaves over 12 variables), all 4096 inputs
+  ok   random types: 60 random formulas of depth 3, all inputs
+   (program tests took 3.6s)
+-- claims of Theorem 'formula' and of the formula table --
+  ok   lambda = 1662771/500000
+  ok   log2(lambda) = 1.733589... < 1.7336
+  ok   v_root = 2.0479792377 < 2.048
+  ok   worst case depth 2: 14 (paper 14)
+  ok   worst case depth 4: 156 (paper 156)
+  ok   worst case depth 6: 1704 (paper 1704)
+  ok   worst case depth 8: 18928 (paper 18928)
+  ok   worst case depth 10: 209568 (paper 209568)
+  ok   worst case depth 12: 2316480 (paper 2316480)
+  ok   table columns d=2: 4^d=16, s^1.811=12.3 (paper 12)
+  ok   table columns d=4: 4^d=256, s^1.811=151.6 (paper 152)
+  ok   table columns d=6: 4^d=4096, s^1.811=1866.3 (paper 1866)
+  ok   table columns d=8: 4^d=65536, s^1.811=22978.5 (paper 22979)
+  ok   table columns d=10: 4^d=1048576, s^1.811=282913.2 (paper 282913)
+  ok   table columns d=12: 4^d=16777216, s^1.811=3483243.7 (paper 3483244)
+====================================================================================================
+FILE ../data/types_formula_long.json
+  ok   207 types, each a pair of disjoint non-empty subsets of A5
+  ok   root type 0 = ({1},{a 5-cycle})
+  ok   all 207 AND-rules and 207 OR-rules valid by enumeration of all child values
+   multiplicity patterns: {(2, 2): 60, (2, 1): 208, (1, 1): 146}
+   word shapes (x' = inverted occurrence): {"xyx'y'": 56, "x'yx": 27, "xyx'": 124, "xy'x'y": 4, 'xyx': 32, "xy'x'": 13, "y'x'": 15, 'xy': 90, "x'y": 35, "x'yx'": 8, "y'x": 4, "x'y'x'": 4, "x'y'": 2}
+  ok   v has 207 rational entries, all >= 1
+  ok   sum_j mult_j v[child_j] <= lambda v[type] for all types and both gates (exact rationals); min relative slack 4.699e-07
+   lambda = 830679/250000 = 3.322716000, log2(lambda) = 1.732362988, v_root = 2.1044867247, max v = 2.161828
+   worst-case root lengths d=1..12: [4, 14, 48, 156, 512, 1704, 5696, 18864, 62784, 208672, 693504, 2303168]
+   growth ratio W(40)/W(39) = 3.322714 (log2 = 1.732362)
+  ok   worst-case root length <= v_root * lambda^d for d <= 40 (consistency with the certificate)
+  ok   every type: all depth-1 formulas (both gates, all signs; distinct variables and one shared variable): 3312 formulas, all inputs
+  ok   every type: all 8 gate patterns of depth 2 (positive literals and random signs): 3312 formulas, all inputs
+  ok   root: all 128 gate patterns of depth 3 on 8 variables (positive and random signs): 256 formulas, all 256 inputs; max length 48
+  ok   root: depth 4 on 16 variables: all-AND, all-OR, both alternating, 12 random formulas with random signs; all 65536 inputs; max length 156 (worst-case bound 156)
+  ok   root: 2 random formulas of depth 5 with repeated variables (32 leaves over 12 variables), all 4096 inputs
+  ok   random types: 60 random formulas of depth 3, all inputs
+   (program tests took 2.1s)
+-- claims for the 207-type system --
+  ok   207 types
+  ok   lambda = 830679/250000 = 3.322716
+  ok   log2(lambda) = 1.7323630 (claimed 1.732363)
+====================================================================================================
+FILE ../data/types_formula_small.json
+  ok   5 types, each a pair of disjoint non-empty subsets of A5
+  ok   root type 0 = ({1},{a 5-cycle})
+  ok   all 5 AND-rules and 5 OR-rules valid by enumeration of all child values
+   multiplicity patterns: {(2, 2): 4, (2, 1): 4, (1, 1): 2}
+   word shapes (x' = inverted occurrence): {"xyx'y'": 4, "xyx'": 4, "x'y": 2}
+  ok   v has 5 rational entries, all >= 1
+  ok   sum_j mult_j v[child_j] <= lambda v[type] for all types and both gates (exact rationals); min relative slack 4.211e-07
+   lambda = 682843/200000 = 3.414215000, log2(lambda) = 1.771553911, v_root = 1.4142135624, max v = 1.414214
+   worst-case root lengths d=1..12: [4, 14, 48, 164, 560, 1912, 6528, 22288, 76096, 259808, 887040, 3028544]
+   growth ratio W(40)/W(39) = 3.414214 (log2 = 1.771553)
+  ok   worst-case root length <= v_root * lambda^d for d <= 40 (consistency with the certificate)
+  ok   every type: all depth-1 formulas (both gates, all signs; distinct variables and one shared variable): 80 formulas, all inputs
+  ok   every type: all 8 gate patterns of depth 2 (positive literals and random signs): 80 formulas, all inputs
+  ok   root: all 128 gate patterns of depth 3 on 8 variables (positive and random signs): 256 formulas, all 256 inputs; max length 48
+  ok   root: depth 4 on 16 variables: all-AND, all-OR, both alternating, 40 random formulas with random signs; all 65536 inputs; max length 164 (worst-case bound 164)
+  ok   root: 6 random formulas of depth 5 with repeated variables (32 leaves over 12 variables), all 4096 inputs
+  ok   random types: 60 random formulas of depth 3, all inputs
+   (program tests took 3.1s)
+-- claims of Theorem 'fsmall' --
+   t0: K (1, 'subgroup', {(1, 1, 1, 1, 1): 1}), T (1, 'not a subgroup', {(5,): 1})
+   t1: K (5, 'subgroup', {(1, 1, 1, 1, 1): 1, (5,): 4}), T (5, 'not a subgroup', {(2, 2, 1): 1, (5,): 2, (3, 1, 1): 2})
+   t2: K (10, 'subgroup', {(5,): 4, (2, 2, 1): 5, (1, 1, 1, 1, 1): 1}), T (10, 'not a subgroup', {(5,): 4, (2, 2, 1): 2, (3, 1, 1): 4})
+   t3: K (10, 'not a subgroup', {(3, 1, 1): 2, (2, 2, 1): 1, (5,): 6, (1, 1, 1, 1, 1): 1}), T (10, 'not a subgroup', {(5,): 4, (3, 1, 1): 4, (2, 2, 1): 2})
+   t4: K (2, 'subgroup', {(1, 1, 1, 1, 1): 1, (2, 2, 1): 1}), T (2, 'not a subgroup', {(5,): 2})
+   t0 and: children [0, 1] mult (2, 2)  word xyx'y'
+   t0 or : children [0, 1] mult (2, 2)  word xyx'y'
+   t1 and: children [2, 0] mult (2, 1)  word xyx'
+   t1 or : children [3, 0] mult (2, 1)  word xyx'
+   t2 and: children [2, 0] mult (2, 1)  word xyx'
+   t2 or : children [4, 1] mult (1, 1)  word x'y
+   t3 and: children [4, 1] mult (1, 1)  word x'y
+   t3 or : children [3, 0] mult (2, 1)  word xyx'
+   t4 and: children [0, 1] mult (2, 2)  word xyx'y'
+   t4 or : children [0, 1] mult (2, 2)  word xyx'y'
+  ok   rules/costs of the five types match the table in the proof of Theorem 'fsmall'
+  ok   t0 absolute; K(t1)=Z5; K(t2)=D5 (subgroup of order 10); K(t3) a 10-element non-subgroup; K(t4)=Z2
+   t0 and: lambda*v - sum = 0
+   t0 or : lambda*v - sum = 0
+   t1 and: lambda*v - sum = 0
+   t1 or : lambda*v - sum = 0
+   t2 and: lambda*v - sum = 0
+   t2 or : lambda*v - sum = 1
+   t3 and: lambda*v - sum = 1
+   t3 or : lambda*v - sum = 0
+   t4 and: lambda*v - sum = 0
+   t4 or : lambda*v - sum = 0
+  ok   exact (sympy): with v=(sqrt2,1,1,1,sqrt2), lambda=2+sqrt2 all inequalities of Lemma 'balanced recursion' hold
+  ok   log2(2+sqrt2) = 1.7715533 lies in (1.77155, 1.77156)
+   NOTE: the paper prints 1.77156; the correctly rounded value is 1.77155 (as an upper bound 1.77156 is still true)
+  ok   small system: worst-case root length <= sqrt2 (2+sqrt2)^d for d <= 40; values d=1..8: [4, 14, 48, 164, 560, 1912, 6528, 22288]
+ALL B2 CHECKS PASSED

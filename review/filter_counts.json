@@ -1,0 +1,37 @@
+{
+ "8": {
+  "patterns": 7,
+  "fine": 0,
+  "coarse": 0
+ },
+ "9": {
+  "patterns": 17,
+  "fine": 0,
+  "coarse": 0
+ },
+ "10": {
+  "patterns": 80,
+  "fine": 0,
+  "coarse": 0
+ },
+ "11": {
+  "patterns": 214,
+  "fine": 0,
+  "coarse": 0
+ },
+ "12": {
+  "patterns": 743,
+  "fine": 18,
+  "coarse": 18
+ },
+ "13": {
+  "patterns": 2061,
+  "fine": 92,
+  "coarse": 92
+ },
+ "14": {
+  "patterns": 6327,
+  "fine": 817,
+  "coarse": 817
+ }
+}

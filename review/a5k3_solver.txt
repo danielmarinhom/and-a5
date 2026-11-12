@@ -1,0 +1,8 @@
+{"seq": "01020102", "group": "A5", "realizable": 1, "total": 174000, "visited": 7508, "order": "120", "states"
+{"seq": "01021012", "group": "A5", "realizable": 1, "total": 41280, "visited": 348, "order": "201", "states": 
+{"seq": "01012012", "group": "A5", "realizable": 0, "total": 0, "visited": 0, "order": "201", "states": [3, 10
+{"seq": "01010212", "group": "A5", "realizable": 0, "total": 0, "visited": 0, "order": "210", "states": [3, 10
+{"seq": "01020102", "group": "A5", "realizable": 1, "total": 174000, "visited": 174000, "order": "012", "state
+{"seq": "01021012", "group": "A5", "realizable": 1, "total": 41280, "visited": 41280, "order": "012", "states"
+{"seq": "01012012", "group": "A5", "realizable": 0, "total": 0, "visited": 0, "order": "012", "states": [3422,
+{"seq": "01010212", "group": "A5", "realizable": 0, "total": 0, "visited": 0, "order": "012", "states": [3422,

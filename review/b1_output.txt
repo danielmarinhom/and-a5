@@ -1,0 +1,69 @@
+== (i) types ==
+  ok   15 types
+  ok   all types: disjoint non-empty sets of even permutations
+  ok   root type 0 = ({1},{a 5-cycle})
+   t0  K: (1, 'subgroup', {(1, 1, 1, 1, 1): 1})   T: (1, 'not a subgroup', {(5,): 1})   rule=comm children=[1, 4]
+   t1  K: (1, 'subgroup', {(1, 1, 1, 1, 1): 1})   T: (1, 'not a subgroup', {(2, 2, 1): 1})   rule=comm children=[2, 3]
+   t2  K: (1, 'subgroup', {(1, 1, 1, 1, 1): 1})   T: (1, 'not a subgroup', {(3, 1, 1): 1})   rule=comm children=[1, 4]
+   t3  K: (3, 'subgroup', {(3, 1, 1): 2, (1, 1, 1, 1, 1): 1})   T: (3, 'not a subgroup', {(3, 1, 1): 2, (2, 2, 1): 1})   rule=conj children=[7, 2]
+   t4  K: (4, 'subgroup', {(1, 1, 1, 1, 1): 1, (2, 2, 1): 3})   T: (4, 'not a subgroup', {(2, 2, 1): 1, (5,): 2, (3, 1, 1): 1})   rule=conj children=[5, 1]
+   t5  K: (12, 'subgroup', {(3, 1, 1): 8, (2, 2, 1): 3, (1, 1, 1, 1, 1): 1})   T: (4, 'not a subgroup', {(2, 2, 1): 1, (5,): 2, (3, 1, 1): 1})   rule=conj children=[6, 11]
+   t6  K: (12, 'subgroup', {(3, 1, 1): 8, (2, 2, 1): 3, (1, 1, 1, 1, 1): 1})   T: (1, 'not a subgroup', {(2, 2, 1): 1})   rule=conj children=[6, 11]
+   t7  K: (6, 'subgroup', {(2, 2, 1): 3, (3, 1, 1): 2, (1, 1, 1, 1, 1): 1})   T: (6, 'not a subgroup', {(3, 1, 1): 3, (5,): 2, (2, 2, 1): 1})   rule=conj children=[9, 10]
+   t8  K: (6, 'subgroup', {(2, 2, 1): 3, (3, 1, 1): 2, (1, 1, 1, 1, 1): 1})   T: (1, 'not a subgroup', {(2, 2, 1): 1})   rule=conj children=[9, 10]
+   t9  K: (6, 'subgroup', {(2, 2, 1): 3, (3, 1, 1): 2, (1, 1, 1, 1, 1): 1})   T: (1, 'not a subgroup', {(2, 2, 1): 1})   rule=conj children=[12, 1]
+   t10 K: (2, 'subgroup', {(1, 1, 1, 1, 1): 1, (2, 2, 1): 1})   T: (1, 'not a subgroup', {(2, 2, 1): 1})   rule=conj children=[4, 1]
+   t11 K: (3, 'subgroup', {(3, 1, 1): 2, (1, 1, 1, 1, 1): 1})   T: (1, 'not a subgroup', {(2, 2, 1): 1})   rule=xyx children=[8, 2]
+   t12 K: (12, 'not a subgroup', {(5,): 4, (3, 1, 1): 2, (2, 2, 1): 5, (1, 1, 1, 1, 1): 1})   T: (4, 'not a subgroup', {(3, 1, 1): 4})   rule=xyx children=[13, 14]
+   t13 K: (2, 'subgroup', {(1, 1, 1, 1, 1): 1, (2, 2, 1): 1})   T: (1, 'not a subgroup', {(2, 2, 1): 1})   rule=conj children=[4, 1]
+   t14 K: (3, 'not a subgroup', {(2, 2, 1): 2, (1, 1, 1, 1, 1): 1})   T: (2, 'not a subgroup', {(3, 1, 1): 1, (2, 2, 1): 1})   rule=conj children=[13, 13]
+== (ii) rules: conditions 1 and 2 of Lemma 'words' by enumeration ==
+  ok   all 15 rules satisfy conditions 1 and 2 (every pair of child values enumerated)
+   multiplicities: {0: ('comm', [1, 4], (2, 2)), 1: ('comm', [2, 3], (2, 2)), 2: ('comm', [1, 4], (2, 2)), 3: ('conj', [7, 2], (2, 1)), 4: ('conj', [5, 1], (2, 1)), 5: ('conj', [6, 11], (2, 1)), 6: ('conj', [6, 11], (2, 1)), 7: ('conj', [9, 10], (2, 1)), 8: ('conj', [9, 10], (2, 1)), 9: ('conj', [12, 1], (2, 1)), 10: ('conj', [4, 1], (2, 1)), 11: ('xyx', [8, 2], (2, 1)), 12: ('xyx', [13, 14], (2, 1)), 13: ('conj', [4, 1], (2, 1)), 14: ('conj', [13, 13], (2, 1))}
+   t0  comm  word xyx^-1y^-1
+   t1  comm  word xyx^-1y^-1
+   t2  comm  word xyx^-1y^-1
+   t3  conj  word x^-1yx
+   t4  conj  word xyx^-1
+   t5  conj  word xyx^-1
+   t6  conj  word xyx^-1
+   t7  conj  word xyx^-1
+   t8  conj  word xyx^-1
+   t9  conj  word xyx^-1
+   t10 conj  word xyx^-1
+   t11 xyx   word xyx
+   t12 xyx   word xyx
+   t13 conj  word xyx^-1
+   t14 conj  word xyx^-1
+== (iii) certificate ==
+  ok   x has 15 positive rational entries
+  ok   sum_children u^(mult-1) x[child] > x[type] for all types (exact rationals); min relative margin 2.995e-06
+  ok   multiplicities in {1,2}
+   u = 346267/1000000, exponent 1+1/log2(1/u) = 1.653576320
+  ok   exponent = 1.653576... < 1.6536
+   threshold u* (rho(A+uB)=1) = 0.3462653262, exponent 1.653573341
+  ok   u* = 0.3462653...
+  ok   threshold exponent 1.653573...
+  ok   certificate u is above the threshold
+   det(I - A - uB) = 2*u**8 + u**7 - 2*u**6 - 3*u**5 + 2*u**3 - 6*u**2 - u + 1   expanded: 2*u**8 + u**7 - 2*u**6 - 3*u**5 + 2*u**3 - 6*u**2 - u + 1
+  ok   det(I-A-uB) equals the paper's polynomial up to the constant factor 1
+   real roots of the paper's polynomial: [-1.3165438239143241, -0.4670624053960014, 0.3462653261761963, 1.3741471418554791]
+  ok   u* is a root of the paper's polynomial
+  ok   u* is the smallest positive root of the paper's polynomial
+== (iv) lengths by dynamic programming over splits ==
+  ok   c_root(4) = 14 (paper: 14)
+  ok   c_root(16) = 144 (paper: 144)
+  ok   c_root(64) = 1392 (paper: 1392)
+  ok   c_root(256) = 13632 (paper: 13632)
+  ok   c_root(1024) = 137472 (paper: 137472)
+  ok   c_root(4096) = 1369600 (paper: 1369600)
+   root lengths n=1..20: [1, 4, 8, 14, 20, 28, 36, 44, 52, 64, 76, 88, 100, 112, 128, 144, 160, 176, 192, 208]
+== (v) explicit programs ==
+  ok   programs of all 15 types for n = 1..12 have the DP length and satisfy their type on ALL inputs (0.1s)
+  ok   root programs n = 1..20: normal form (constant = 1), value 1 on all non-all-ones inputs and the root 5-cycle on all-ones, ALL 2^n inputs (1.9s)
+   all normal-form elements non-identity (n=2..20): True
+== (vi) data/programs_and.json on all inputs ==
+  ok   programs_and.json: n = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]: identity except on all-ones (a 5-cycle there), all 2^n inputs; lengths equal the DP lengths
+   lengths: [1, 4, 8, 14, 20, 28, 36, 44, 52, 64, 76, 88, 100, 112, 128, 144]
+   label sequence of the n=4 program (length 14): 01232310132321
+ALL B1 CHECKS PASSED
