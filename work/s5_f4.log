@@ -1,0 +1,18 @@
+[      0s] round 0: types 39 expanded 6 rules 63 | optimistic(f=4.0) p=1.33334 frontier 2 | REAL q*=1.00000 p*=2.00000 policy types 3
+[     59s] round 20: types 555 expanded 57 rules 1234 | optimistic(f=4.0) p=1.50001 frontier 4 | REAL q*=1.46952 p*=1.68050 policy types 15
+[     90s] round 40: types 984 expanded 122 rules 2646 | optimistic(f=4.0) p=1.59023 frontier 1 | REAL q*=1.50309 p*=1.66530 policy types 22
+[    120s] round 60: types 1286 expanded 163 rules 3925 | optimistic(f=4.0) p=1.59864 frontier 6 | REAL q*=1.52459 p*=1.65591 policy types 24
+[    152s] round 80: types 1534 expanded 239 rules 5933 | optimistic(f=4.0) p=1.62928 frontier 4 | REAL q*=1.52459 p*=1.65591 policy types 25
+[    165s] round 100: types 1663 expanded 302 rules 6959 | optimistic(f=4.0) p=1.64439 frontier 4 | REAL q*=1.52459 p*=1.65591 policy types 25
+[    175s] round 120: types 2101 expanded 335 rules 8176 | optimistic(f=4.0) p=1.64126 frontier 2 | REAL q*=1.53005 p*=1.65357 policy types 27
+[    179s] round 140: types 2156 expanded 374 rules 8808 | optimistic(f=4.0) p=1.64961 frontier 3 | REAL q*=1.53005 p*=1.65357 policy types 27
+[    195s] round 160: types 2471 expanded 435 rules 10540 | optimistic(f=4.0) p=1.64830 frontier 4 | REAL q*=1.53005 p*=1.65357 policy types 27
+[    241s] round 180: types 3384 expanded 488 rules 13589 | optimistic(f=4.0) p=1.63706 frontier 2 | REAL q*=1.53005 p*=1.65357 policy types 24
+[    246s] round 200: types 3485 expanded 528 rules 14286 | optimistic(f=4.0) p=1.63712 frontier 2 | REAL q*=1.53005 p*=1.65357 policy types 24
+[    337s] round 220: types 4373 expanded 566 rules 16788 | optimistic(f=4.0) p=1.65128 frontier 2 | REAL q*=1.53005 p*=1.65357 policy types 24
+[    357s] round 240: types 4674 expanded 606 rules 18836 | optimistic(f=4.0) p=1.64768 frontier 1 | REAL q*=1.53005 p*=1.65357 policy types 24
+[    384s] round 260: types 5124 expanded 648 rules 21523 | optimistic(f=4.0) p=1.65231 frontier 2 | REAL q*=1.53005 p*=1.65357 policy types 24
+[    390s] round 280: types 5235 expanded 680 rules 22421 | optimistic(f=4.0) p=1.65287 frontier 1 | REAL q*=1.53005 p*=1.65357 policy types 24
+[    394s] round 295: types 5285 expanded 702 rules 22924 | optimistic(f=4.0) p=1.65352 frontier 0 | REAL q*=1.53005 p*=1.65357 policy types 24
+optimistic policy closed: no unexpanded type is used
+FINAL real q*=1.530050 exponent 1.653573  types 5285 expanded 702
