@@ -1,0 +1,8 @@
+restriction filter (AND_3 patterns up to length 10): 2061 -> 92 label classes
+L=13: 92 label classes {(2, 3, 4, 4): 34, (3, 3, 3, 4): 46, (2, 2, 4, 5): 4, (2, 3, 3, 5): 8}; already done 172; todo 58
+  10/58 done, 6s
+  20/58 done, 8s
+  30/58 done, 12s
+  40/58 done, 16s
+  50/58 done, 24s
+L=13: 230/92 label classes decided; realizable: 0  (26s)

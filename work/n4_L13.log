@@ -1,0 +1,10 @@
+lemma filter: 2061 -> 712 label classes
+L=13: 712 label classes {(3, 3, 3, 4): 489, (2, 3, 3, 5): 60, (2, 3, 4, 4): 153, (2, 2, 4, 5): 10}; already done 0; todo 712
+  20/712 done, 405s
+  40/712 done, 405s
+  60/712 done, 575s
+  80/712 done, 637s
+  100/712 done, 637s
+  120/712 done, 690s
+  140/712 done, 806s
+  160/712 done, 7238s
